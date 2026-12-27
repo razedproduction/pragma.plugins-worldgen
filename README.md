@@ -7,7 +7,7 @@ and 2D maps, made from a seed.
 
 ## Status
 
-**0.0.1, M0: design.** There is no code yet. Work starts with the plugins, after the editor; see the
+**0.0.1: the design is approved.** There is no code yet. Work starts with the plugins, after the editor; see the
 [roadmap](docs/roadmap.md).
 
 ## What it will do
@@ -16,7 +16,10 @@ and 2D maps, made from a seed.
   water, climate, and biomes from that.
 - **Detail near the player, made as they come:** rocks, hills, places for trees and grass. It is never stored, because the
   same seed always gives the same place. Only changes made by players are saved.
-- **The developer decides how much to leave to it:** a few sliders, nodes for more, and every map can be painted or imported.
+- **Our Earth out of the box,** coarse data with invented detail, so that relief and nature are recognized.
+- **A nature that lives,** together with Physis: rain raises rivers, snow comes and goes, burnt woods grow again. It is made to be believed, not
+  to be exact, and to be very fast.
+- **The developer controls everything:** each part can be set, painted, replaced or left out.
 
 It is a plugin, so a game without it pays nothing, and another generator can take its place.
 
