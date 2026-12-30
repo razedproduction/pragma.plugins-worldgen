@@ -11,13 +11,13 @@ land is shaped with brushes in the scene itself, in the light and at the quality
 
 - One person makes a believable island of some square kilometres in an evening.
 - A seed gives a first shape in seconds, so nobody begins with an empty plain. From there on the hand decides.
-- **[owner]** No planets, no data of the Earth, no climate. Who wants them builds them from the parts (section 5).
+- **[owner]** No planets, no data of the Earth in what we ship, no climate. Who wants them builds them from the parts (section 5).
 
 ## 2. What it does
 
 | Step | Tool |
 |---|---|
-| First shape | a seed and a few sliders (size, height, roughness, share of water), an imported height map, or a flat plain |
+| First shape | a seed and a few sliders (size, height, roughness, share of water), an imported height map, a piece of a real place (section 4), or a flat plain |
 | Shape | brushes: raise, lower, flatten to a height, smooth, roughen, erode by water; size, strength and softness |
 | Layers | grass, rock, sand, snow: laid by rules for height and slope, and painted over by hand; what is painted wins over the rule |
 | Plants and stones | a brush with groups of models: how many, how large, on which slope, height and layer; single ones can be moved and deleted |
@@ -43,6 +43,11 @@ The same tool makes the ground of a **2D game**: a line of heights seen from the
 - **Library and editor:** all operations are a library without an interface. The panel is an extension of the editor. So a game can use
   the same operations while it runs: an endless world from a seed, digging, a map editor for players.
 - **One ground for everybody:** renderer, Physis, plants, water and AI read the same heights and layers.
+- **A real place (2026-12-30):** the developer downloads a file of heights, such as a GeoTIFF of Copernicus GLO-30 with a step of 30 m,
+  picks a rectangle on it, and gets its relief in metres and true to scale. The reader knows where the file lies on the Earth, turns
+  degrees into metres, fills holes in the data, and keeps the notice that the source asks for beside the project. Such data has mountains and valleys but no
+  stones or ditches: rules add detail finer than the file, and the brushes do the rest. No connection to map services in the editor: they
+  have keys, prices and terms that change without us. Which part of GeoTIFF is read, and by which pure Rust reader, is decided with M1.
 - **Repeatable:** the same seed, rules and strokes give the same bytes on any number of workers.
 
 ## 5. Ground for more
@@ -63,7 +68,7 @@ The same tool makes the ground of a **2D game**: a line of heights seen from the
 
 ## 7. Not here
 
-Planets, real data of the Earth, climate, living nature, cities and buildings, painting of textures, modelling of plants.
+Planets, data of the Earth that comes with the engine, downloads from map services, satellite pictures as textures, climate, living nature, cities and buildings, painting of textures, modelling of plants.
 
 ## 8. Order and tests
 

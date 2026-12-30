@@ -11,7 +11,7 @@ the scene itself, as in the editor of Crysis.
 
 ## What it will do
 
-- **A first shape in seconds,** from a seed and a few sliders, or from an imported height map.
+- **A first shape in seconds,** from a seed and a few sliders, from an imported height map, or from the heights of a real place.
 - **Brushes** that raise, lower, flatten, smooth and erode, seen at once in the light of the game.
 - **Layers** of grass, rock, sand and snow by height and slope, painted over by hand where wanted.
 - **Plants and stones** by brush, **roads and rivers** by a line, **caves** where they are needed.
