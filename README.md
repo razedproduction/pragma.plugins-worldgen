@@ -2,26 +2,23 @@
 
 ![License](https://img.shields.io/badge/license-Apache--2.0-blue)
 
-A pure-Rust world generator for the [pragma engine](https://github.com/razedproduction/pragma.engine): planets, flat worlds
-and 2D maps, made from a seed.
+A pure-Rust terrain tool for the [pragma engine](https://github.com/razedproduction/pragma.engine): land is shaped with brushes in
+the scene itself, as in the editor of Crysis.
 
 ## Status
 
-**0.0.1: the design is approved.** There is no code yet. Work starts with the plugins, after the editor; see the
-[roadmap](docs/roadmap.md).
+**0.0.1: design.** There is no code yet. Work starts after the editor; see the [roadmap](docs/roadmap.md).
 
 ## What it will do
 
-- **A draft of the whole world, made once:** continents and seas, mountains where plates meet, valleys, rivers and lakes cut by
-  water, climate, and biomes from that.
-- **Detail near the player, made as they come:** rocks, hills, places for trees and grass. It is never stored, because the
-  same seed always gives the same place. Only changes made by players are saved.
-- **Our Earth out of the box,** coarse data with invented detail, so that relief and nature are recognized.
-- **A nature that lives,** together with Physis: rain raises rivers, snow comes and goes, burnt woods grow again. It is made to be believed, not
-  to be exact, and to be very fast.
-- **The developer controls everything:** each part can be set, painted, replaced or left out.
+- **A first shape in seconds,** from a seed and a few sliders, or from an imported height map.
+- **Brushes** that raise, lower, flatten, smooth and erode, seen at once in the light of the game.
+- **Layers** of grass, rock, sand and snow by height and slope, painted over by hand where wanted.
+- **Plants and stones** by brush, **roads and rivers** by a line, **caves** where they are needed.
+- **The same operations in a running game,** for endless worlds from a seed, digging, or a map editor for players.
 
-It is a plugin, so a game without it pays nothing, and another generator can take its place.
+It is a plugin, so a game without it pays nothing. Each step can be left out or replaced by the developer's own. It makes no planets, but
+does not stand in the way of someone who wants to build one from these parts.
 
 ## Place in the pragma ecosystem
 
@@ -29,10 +26,10 @@ It uses public interfaces only, and no component depends on it.
 
 | Component | What it gets from here |
 |---|---|
-| [pragma.component-renderer](https://github.com/razedproduction/pragma.component-renderer) | Heights and material layers for terrain and planets, places for plants, rivers and seas |
-| [Physis, pragma.component-physics](https://github.com/razedproduction/pragma.component-physics) | The same heights for collision; heights, seas and climate for the air of a planet (S23) |
+| [pragma.component-renderer](https://github.com/razedproduction/pragma.component-renderer) | Heights and layers of the terrain, places of plants, beds of rivers |
+| [Physis, pragma.component-physics](https://github.com/razedproduction/pragma.component-physics) | The same heights for collision |
 | [pragma.component-ai](https://github.com/razedproduction/pragma.component-ai) | The ground for navigation |
-| [pragma.component-editor](https://github.com/razedproduction/pragma.component-editor) | Sliders, nodes and a view of the world while it is changed |
+| [pragma.component-editor](https://github.com/razedproduction/pragma.component-editor) | The panel with the brushes |
 
 Details: [design](docs/design.md), [roadmap](docs/roadmap.md), [decisions](DECISIONS.md).
 
